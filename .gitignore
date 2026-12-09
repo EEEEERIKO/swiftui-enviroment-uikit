@@ -1,0 +1,29 @@
+# MARK: - Xcode User Data
+**/xcuserdata/
+**/*.xcuserstate
+**/*.xccheckout
+**/*.moved-aside
+
+# MARK: - Build Products
+**/DerivedData/
+**/build/
+**/Build/
+
+# MARK: - Swift Package Manager
+.build/
+Packages/
+Package.resolved
+
+# MARK: - CocoaPods
+Pods/
+
+# MARK: - Carthage
+Carthage/Build/
+
+# MARK: - macOS
+.DS_Store
+
+# MARK: - Temporary Files
+*.swp
+*.tmp
+*.bak
